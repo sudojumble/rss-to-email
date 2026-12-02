@@ -6,6 +6,9 @@ export const feeds = [
   // BleepingComputer
   'https://www.bleepingcomputer.com/feed/',
 
+  // TheHackerNews
+  'https://feeds.feedburner.com/TheHackersNews',
+
   // Nicola Suter
   'https://tech.nicolonsky.ch/index.xml',
 
